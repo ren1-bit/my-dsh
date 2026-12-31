@@ -1,0 +1,14 @@
+{
+  "name": "my-dsh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Harness Bench Agent with a strict tool whitelist and proxy-aware HTTP",
+  "engines": {
+    "node": ">=24.22.3"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node tests/e2e.test.mjs"
+  }
+}
